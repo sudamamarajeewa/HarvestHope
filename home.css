@@ -1,0 +1,51 @@
+/* ===== Home Page Specific CSS ===== */
+
+/* Body text color override */
+body {
+  color: #f9f871; /* light yellow text for contrast on dark background */
+}
+
+/* Section titles (h1, h2) */
+.section-title {
+  font-size: 3rem; /* or try 4rem for even larger */
+  font-weight: bold;
+  color: #ffc60a; /* bright aqua */
+}
+
+/* Section subtitle (like the website URL) */
+.section-subtitle {
+  color: #ffcc00; /* golden yellow */
+  font-size: 1.2rem;
+}
+
+/* Light text paragraph */
+.text-light {
+  font-size: 1.5rem;
+  color: #ffffff; /* pure white */
+}
+
+/* Card titles (Mission, Vision, Content) */
+.card-title {
+  color: #ffa500; /* orange */
+}
+
+/* Card content paragraphs */
+.card-content p {
+  color: #e0e0e0; /* light grey */
+}
+
+/* Buttons inside content section */
+.button {
+  background-color: #ffbb00;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #cc9c00;
+}

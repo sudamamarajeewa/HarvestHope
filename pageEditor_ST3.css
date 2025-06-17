@@ -1,0 +1,101 @@
+.container {
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    margin-top: 30px; /* Increased from 20px to 30px for more space */
+}
+
+main {
+    flex: 3;
+    font-family: 'Poppins', sans-serif;
+}
+
+aside {
+    flex: 1;
+    background-color: #1c1c1c;
+    padding: 15px;
+    border: 1px solid #282828;
+    margin-right: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #2c2b2b;
+    background-color: #2e2d2d;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.ref li {
+    list-style: none;
+    padding-bottom: 9px;
+    font-family: 'Poppins', sans-serif;
+}
+
+aside a {
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+aside li {
+    padding-bottom: 4px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Fix for content appearing behind fixed header - increased top padding */
+.stud {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2; /* Changed from 0 to improve readability */
+    background-color: #2a2a2a;
+    color: white;
+    padding-top: 150px; /* Increased from 120px to 150px for more space */
+    padding-bottom: 20px; /* Added padding at bottom for better spacing */
+    margin-top: 0; /* Changed from 8px to align with top of page */
+}
+
+/* Additional adjustment to ensure top section is fully visible */
+body {
+    padding-top: 30px; /* Add some padding to the body */
+}
+
+.top {
+    position: fixed;
+    bottom: 5%;
+    right: 5%;
+    font-family: 'Poppins', sans-serif;
+}
+
+.top a {
+    padding: 10px 20px; /* Adds padding for button-like feel */
+    background-color: #D8931D; /* Button color */
+    color: white; /* Text color */
+    text-decoration: none; /* Removes underline */
+    font-family: 'Poppins', sans-serif;
+    border-radius: 20px; /* Rounds the corners */
+    font-size: 12px; /* Adjust font size */
+    font-weight: bold; /* Make the text stand out */
+}
+
+
+.top a:hover {
+    background-color: #D8931D;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.top-level-ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+img {
+    width: 90%;
+}

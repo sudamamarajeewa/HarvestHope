@@ -1,0 +1,93 @@
+/* global.css */
+
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #fefefe;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background-color: #2d6a4f; /* dark green */
+  padding: 10px 20px;
+}
+
+.header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+/* Navigation Links */
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links ul li a {
+  color: #f1faee;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links ul li a:hover,
+.nav-links ul li a:focus {
+  background-color: #52b788; /* lighter green */
+  color: #1b4332;
+  outline: none;
+}
+
+/* Main page container */
+.page-container {
+  flex: 1;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.page-container h1 {
+  margin-bottom: 15px;
+  color: #1b4332;
+  font-size: 2.2rem;
+}
+
+.page-container p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #2f2f2f;
+}
+
+
+
+/* Responsive navigation for smaller screens */
+@media (max-width: 600px) {
+  .nav-links ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .header nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

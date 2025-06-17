@@ -1,0 +1,76 @@
+/* global.css */
+
+/* Reset and base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fefefe;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header and Navigation */
+.header {
+  background-color: #007d00;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links ul li a:hover,
+.nav-links ul li a:focus {
+  background-color: #005a00;
+  outline: none;
+}
+
+/* Main Content */
+.page-container {
+  flex-grow: 1;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.page-container h1 {
+  color: #007d00;
+  margin-bottom: 15px;
+  font-size: 2.5rem;
+}
+
+.page-container p {
+  font-size: 1.2rem;
+  color: #444;
+}
